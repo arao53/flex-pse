@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-02
+
 ### Added
 
 - **Server and space-cooling unit models.** `Server` models one server's step-mean IT power (idle to peak with utilization, plus fan cube law), a linear PDU loss, and its heat split between room air (`air_heat`) and a liquid loop (`liquid_heat`). Utilization is data or a live time-indexed Pyomo component, and optional per-server `unit_commitment` status gates the whole draw and heat. The new `thermalmanagement` package adds `SpaceCooling`, which meets a `cooling_load` input at a constant COP plus an ancillary fan and pump intensity. Its default COP of 3 (a CRAH or CRAC) is a placeholder; a chiller plant is `SpaceCooling(cop=5.0)`. The units do not reference each other: a flowsheet sets each `cooling_load`. Every default build is an LP. See `docs/explanation/datacenter_model.md`.
