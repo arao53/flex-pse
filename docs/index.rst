@@ -20,9 +20,11 @@ schedule flexible industrial energy operations.
    explanation/model_and_block_structure
    explanation/relaxation_policies
    explanation/solve_strategies
+   explanation/reformulation
    explanation/config_schema
    explanation/energy_nomenclature
    explanation/reported_cost
+   explanation/demand_response
    explanation/pass_through_and_bypass
    explanation/degradation
    explanation/design_annualization
@@ -62,6 +64,7 @@ schedule flexible industrial energy operations.
    reference/flexops/logic
    reference/flexops/properties
    reference/flexops/costing
+   reference/flexops/reformulate
    reference/flexops/testing
    reference/flexops/unit_models/index
    reference/flexparameterize/index
