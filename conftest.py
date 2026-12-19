@@ -1,8 +1,13 @@
 """Repo-wide pytest configuration: tier-marker enforcement and unit-tier guards."""
 
 import importlib.util
+import os
 
 import pytest
+
+# Before torch loads: one OpenMP thread per worker; allow conda's 2nd libomp.
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
 
 pytest_plugins = ["pytester"]
 
